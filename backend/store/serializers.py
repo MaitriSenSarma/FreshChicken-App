@@ -769,10 +769,17 @@ class AdminReviewSerializer(serializers.ModelSerializer):
         read_only_fields = fields
 
     def get_customer_name(self, obj):
-        return (
-            obj.customer.get_full_name()
-            or obj.customer.email
-        )
+        full_name = obj.customer.get_full_name().strip()
+
+        if full_name:
+            return full_name
+
+        username = obj.customer.username or "Customer"
+
+        if "@" in username:
+            return "Customer"
+
+        return username
 
 class AdminReviewCreateSerializer(serializers.ModelSerializer):
     customer = serializers.PrimaryKeyRelatedField(
@@ -831,12 +838,18 @@ class PublicReviewSerializer(serializers.ModelSerializer):
             "comment",
             "created_at",
         ]
-
     def get_customer_name(self, obj):
-        return (
-            obj.customer.get_full_name()
-            or obj.customer.email
-        )
+        full_name = obj.customer.get_full_name().strip()
+
+        if full_name:
+            return full_name
+
+        username = obj.customer.username or "Customer"
+
+        if "@" in username:
+            return "Customer"
+
+        return username
 
 class CouponSerializer(serializers.ModelSerializer):
     class Meta:

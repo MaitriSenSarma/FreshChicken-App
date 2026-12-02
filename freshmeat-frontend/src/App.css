@@ -2025,79 +2025,39 @@ main {
 }
 
 .store-buttons {
-
   display: flex;
-
-  flex-wrap: wrap;
-
-  gap: 9px;
-
-}
-
-.store-button {
-
-  min-height: 43px;
-
-  padding: 7px 10px;
-
-  display: flex;
-
   align-items: center;
-
-  gap: 8px;
-
-  border: 1px solid #65566e;
-
-  border-radius: 7px;
-
-  background: #2b2034;
-
-  color: #fff;
-
-  transition: background 0.2s;
-
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 15px;
 }
 
-.store-button:hover {
-
-  background: #3c2a4d;
-
+.store-buttons a {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
 }
 
-.store-symbol,
-
-.play-symbol {
-
-  font-size: 20px;
-
+.store-badge {
+  width: 150px;
+  height: 50px;
+  object-fit: contain;
 }
 
-.play-symbol {
-
-  color: #a7e3b3;
-
+.store-badge.google-badge {
+  width: 165px;
+  height: 55px;
 }
 
-.store-button > span:last-child {
-
-  display: grid;
-
-  gap: 3px;
-
+.store-buttons a:hover .store-badge {
+  transform: translateY(-2px);
 }
 
-.store-button small {
-
-  color: #c7bbd0;
-
-  font-size: 8px;
-
-}
-
-.store-button strong {
-
-  font-size: 11px;
-
+@media (max-width: 480px) {
+  .store-badge {
+    width: 135px;
+    height: 45px;
+  }
 }
 
 .footer-links-column,

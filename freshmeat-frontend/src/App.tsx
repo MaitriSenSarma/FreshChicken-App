@@ -1095,11 +1095,10 @@ const newItem: SharedCartItem = {
 
        <span>Fresh picks for your kitchen, every day.</span>
 
-        <span className="announcement-right">
-
-          <Phone size={13} /> Customer care: add client phone number
-
-        </span>
+        <a className="announcement-right" href="tel:+9179800-72500">
+  <Phone size={13} />
+  Customer care: +9179800-72500
+</a>
 
       </div>
 
@@ -1859,46 +1858,33 @@ const newItem: SharedCartItem = {
             <h4 className="store-heading">GET THE APP</h4>
 
             <div className="store-buttons">
+  <a
+    href="YOUR_APPLE_APP_LINK"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Download on the App Store"
+  >
+    <img
+      src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us"
+      alt="Download on the App Store"
+      className="store-badge google-badge"
+    />
+  </a>
 
-              <a
-
-                className="store-button"
-
-                href="https://www.apple.com/app-store/"
-
-                target="_blank"
-
-                rel="noreferrer"
-
-              >
-
-                <span className="store-logo apple-logo">A</span>
-
-                <span><small>Download on the</small><strong>App Store</strong></span>
-
-              </a>
-
-              <a
-
-                className="store-button"
-
-                href="https://play.google.com/store"
-
-                target="_blank"
-
-                rel="noreferrer"
-
-              >
-
-                <span className="play-symbol">▶</span>
-
-                <span><small>GET IT ON</small><strong>Google Play</strong></span>
-
-              </a>
-
-            </div>
-
-          </div>
+  <a
+    href="YOUR_GOOGLE_PLAY_LINK"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Get it on Google Play"
+  >
+    <img
+      src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
+      alt="Get it on Google Play"
+      className="store-badge google-badge"
+    />
+  </a>
+</div>
+</div>
 
           <div className="footer-links-column">
             <h3>Useful Links</h3>
@@ -1924,15 +1910,15 @@ const newItem: SharedCartItem = {
 
     <Mail size={16} />
 
-    support@example.com
+    orders@freshca.net
 
   </a>
 
-  <a href="tel:+910000000000">
+  <a href="tel:+917980072500">
 
     <Phone size={16} />
 
-    +91 00000 00000
+    +917980072500
 
   </a>
 
